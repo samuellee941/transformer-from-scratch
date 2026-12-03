@@ -1,0 +1,7 @@
+{
+  "name": "tinystories",
+  "steps": 5000,
+  "elapsed_s": 7880.8,
+  "diverged": false,
+  "final_val_loss": 1.6574659103155136
+}
