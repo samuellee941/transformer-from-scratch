@@ -1,0 +1,102 @@
+{
+  "input": "data/TinyStoriesV2-GPT4-train.txt",
+  "vocab_size": 10000,
+  "num_merges": 9743,
+  "train_seconds": 49.2,
+  "peak_rss_main_gb": 0.13,
+  "peak_rss_worker_gb": 0.27,
+  "longest_tokens": [
+    " accomplishment",
+    " disappointment",
+    " responsibility",
+    " uncomfortable",
+    " compassionate",
+    " understanding",
+    " neighbourhood",
+    " Unfortunately",
+    " determination",
+    " encouragement"
+  ],
+  "first_merges": [
+    [
+      " ",
+      "t"
+    ],
+    [
+      "h",
+      "e"
+    ],
+    [
+      " ",
+      "a"
+    ],
+    [
+      " ",
+      "s"
+    ],
+    [
+      " ",
+      "w"
+    ],
+    [
+      "n",
+      "d"
+    ],
+    [
+      " t",
+      "he"
+    ],
+    [
+      "e",
+      "d"
+    ],
+    [
+      " ",
+      "b"
+    ],
+    [
+      " t",
+      "o"
+    ],
+    [
+      " a",
+      "nd"
+    ],
+    [
+      " ",
+      "h"
+    ],
+    [
+      " ",
+      "f"
+    ],
+    [
+      "i",
+      "n"
+    ],
+    [
+      " ",
+      "T"
+    ],
+    [
+      " w",
+      "a"
+    ],
+    [
+      "r",
+      "e"
+    ],
+    [
+      "i",
+      "t"
+    ],
+    [
+      "o",
+      "u"
+    ],
+    [
+      " ",
+      "l"
+    ]
+  ]
+}

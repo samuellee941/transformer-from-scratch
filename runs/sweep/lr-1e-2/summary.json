@@ -1,0 +1,7 @@
+{
+  "name": "sweep/lr-1e-2",
+  "steps": 1000,
+  "elapsed_s": 1491.7,
+  "diverged": false,
+  "final_val_loss": 2.7846077466011048
+}

@@ -1,0 +1,9 @@
+{
+  "input": "data/TinyStoriesV2-GPT4-train.txt",
+  "output": "data/TinyStoriesV2-GPT4-train.bin",
+  "tokens": 541229347,
+  "bytes": 2227753162,
+  "bytes_per_token": 4.116,
+  "seconds": 68.3,
+  "throughput_mb_per_s": 32.6
+}
